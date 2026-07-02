@@ -3,16 +3,6 @@ public class Carro extends Veiculo {
     private int numeroPortas;
     private String tipoCombustivel;
 
-    public Carro(String placa, String marca, String modelo,
-                  int ano, double valorDiaria,
-                  int numeroPortas, String tipoCombustivel) {
-
-        super(placa, marca, modelo, ano, valorDiaria);
-
-        this.numeroPortas = numeroPortas;
-        this.tipoCombustivel = tipoCombustivel;
-    }
-
     public int getNumeroPortas() {
         return numeroPortas;
     }

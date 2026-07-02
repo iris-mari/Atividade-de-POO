@@ -2,13 +2,7 @@ public class CarroEletrico extends Carro {
 
     private int nivelBateria;
 
-    public CarroEletrico(String placa, String marca, String modelo,
-                         int ano, double valorDiaria,
-                         int numeroPortas) {
-
-        super(placa, marca, modelo, ano, valorDiaria,
-              numeroPortas, "Elétrico");
-
+    public CarroEletrico() {
         this.nivelBateria = 100;
     }
 

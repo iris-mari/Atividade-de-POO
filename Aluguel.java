@@ -8,12 +8,8 @@ public class Aluguel {
     private LocalDate dataFim;
     private double valorTotal;
 
-    public Aluguel(Veiculo veiculo, Cliente cliente, LocalDate dataInicio, int dias) {
-        this.veiculo = veiculo;
-        this.cliente = cliente;
-        this.dataInicio = dataInicio;
-        this.dataFim = dataInicio.plusDays(dias);
-        calcularValorFinal();
+    public Aluguel() {
+        this.dataInicio = LocalDate.now();
     }
 
     public double calcularValorFinal() {
@@ -26,16 +22,32 @@ public class Aluguel {
         return veiculo;
     }
 
+    public void setVeiculo(Veiculo veiculo) {
+        this.veiculo = veiculo;
+    }
+
     public Cliente getCliente() {
         return cliente;
+    }
+
+    public void setCliente(Cliente cliente) {
+        this.cliente = cliente;
     }
 
     public LocalDate getDataInicio() {
         return dataInicio;
     }
 
+    public void setDataInicio(LocalDate dataInicio) {
+        this.dataInicio = dataInicio;
+    }
+
     public LocalDate getDataFim() {
         return dataFim;
+    }
+
+    public void setDataFim(LocalDate dataFim) {
+        this.dataFim = dataFim;
     }
 
     public double getValorTotal() {
