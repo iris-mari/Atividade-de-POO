@@ -1,11 +1,12 @@
-public class CarroEletrico extends Carro {
+public class CarroEletrico extends Carro implements Eletrico {
 
     private int nivelBateria;
 
     public CarroEletrico() {
         this.nivelBateria = 100;
     }
-
+    
+@Override
     public void carregarBateria() {
         nivelBateria = 100;
     }

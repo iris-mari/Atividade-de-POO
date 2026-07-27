@@ -8,10 +8,6 @@ public class Aluguel {
     private LocalDate dataFim;
     private double valorTotal;
 
-    public Aluguel() {
-        this.dataInicio = LocalDate.now();
-    }
-
     public double calcularValorFinal() {
         long dias = java.time.temporal.ChronoUnit.DAYS.between(dataInicio, dataFim);
         valorTotal = veiculo.calcularValorAluguel((int) dias);
