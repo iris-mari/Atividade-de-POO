@@ -3,6 +3,7 @@ public class Pessoa {
     private String nome;
     private String cpf;
     private String telefone;
+    private int idade;
 
     public String getNome() {
         return nome;
@@ -26,5 +27,13 @@ public class Pessoa {
 
     public void setTelefone(String telefone) {
         this.telefone = telefone;
+    }
+
+    public int getIdade() {
+        return idade;
+    }
+
+    public void setIdade(int idade) {
+        this.idade = idade;
     }
 }
