@@ -10,7 +10,8 @@ public class DatabaseConfig {
     private static final String SERVER_URL = "jdbc:mysql://localhost:3306/?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true";
     private static final String DB_URL = "jdbc:mysql://localhost:3306/trabalho_poo?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true";
     private static final String USER = "root";
-    private static final String PASSWORD = "Larissalinda2008@";
+    private static final String PASSWORD = "Junin_2015";
+
 
     public static Connection getConnection() throws SQLException {
         try {

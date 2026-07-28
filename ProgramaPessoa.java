@@ -4,7 +4,9 @@ public class ProgramaPessoa {
         System.out.println("Nome: " + pessoa1.getNome());
         System.out.println("Data de Nascimento: " + pessoa1.getDataNasc());
 
-        PessoaFisica pf1 = new PessoaFisica("123.456.789-00", 'M');
+        PessoaFisica pf1 = new PessoaFisica("Maria", "15/05/1995", "123.456.789-00", 'F');
+        System.out.println("Nome PF: " + pf1.getNome());
+        System.out.println("Data Nasc PF: " + pf1.getDataNasc());
         System.out.println("CPF: " + pf1.getCpf());
         System.out.println("Sexo: " + pf1.getSexo());
 
@@ -12,3 +14,4 @@ public class ProgramaPessoa {
         System.out.println("CNPJ: " + pj1.getCnpj());
     }
 }
+
